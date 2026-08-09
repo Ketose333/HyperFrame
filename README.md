@@ -1,3 +1,5 @@
+<a id="readme-top"></a>
+
 # HyperFrame
 
 A JUCE VST3 chiptune synth built around a drawable stepped wavetable oscillator — inspired by the Game Boy wave channel, LSDJ-style wave-table performance, classic drawn-wave editing, editable reference-cycle waves, and raw source streams.
@@ -12,6 +14,8 @@ A JUCE VST3 chiptune synth built around a drawable stepped wavetable oscillator 
 
 Get the latest VST3 from the [Releases page](https://github.com/Ketose333/HyperFrame/releases).
 
+<p align="right">(<a href="#readme-top">Back to top</a>)</p>
+
 ## Table of Contents
 
 1. [Overview](#overview)
@@ -20,7 +24,9 @@ Get the latest VST3 from the [Releases page](https://github.com/Ketose333/HyperF
 4. [Build](#build)
 5. [Project Notes](#project-notes)
 6. [License](#license)
-7. [Release Checklist](#release-checklist)
+7. [Contact](#contact)
+
+<p align="right">(<a href="#readme-top">Back to top</a>)</p>
 
 ## Overview
 
@@ -28,6 +34,8 @@ HyperFrame is a DAW-oriented chip instrument. The repository contains the
 product/design notes and a small framework-neutral DSP core prototype. The
 first implementation target is a VST3 instrument, but the engine is
 intentionally kept independent from any plug-in SDK.
+
+<p align="right">(<a href="#readme-top">Back to top</a>)</p>
 
 ## Engine Modes
 
@@ -85,6 +93,8 @@ clamp length, bit depth, interpolation, velocity, gate, mono defaults, and pitch
 divider grids to source-specific values while avoiding fault-level emulation.
 WS and PCE use unsigned-style wave quantization; SCC uses signed 8-bit wave
 quantization.
+
+<p align="right">(<a href="#readme-top">Back to top</a>)</p>
 
 ## Features
 
@@ -150,6 +160,8 @@ source is loaded; the format may still change before a 1.0 release.
 - Square/noise wave generation as editable oscillator sources.
 - Normalize and smooth operations.
 
+<p align="right">(<a href="#readme-top">Back to top</a>)</p>
+
 ## Build
 
 Core smoke test:
@@ -179,9 +191,15 @@ Release package:
 .\scripts\package_release.ps1
 ```
 
+<p align="right">(<a href="#readme-top">Back to top</a>)</p>
+
 ## Project Notes
 
 Internal planning documents live in `docs/internal`.
+
+Release preparation is tracked with the project notes rather than in this public overview. Published binaries and version notes are available on the [Releases page](https://github.com/Ketose333/HyperFrame/releases).
+
+<p align="right">(<a href="#readme-top">Back to top</a>)</p>
 
 ## License
 
@@ -191,13 +209,11 @@ HyperFrame is licensed under the GNU Affero General Public License v3.0 only
 The VST3 wrapper uses JUCE 8.0.12 under JUCE's AGPLv3 option. Third-party
 notices are listed in `THIRD_PARTY_NOTICES.md`.
 
-## Release Checklist
+<p align="right">(<a href="#readme-top">Back to top</a>)</p>
 
-- Confirm the release is distributed under `AGPL-3.0-only`.
-- Confirm release metadata: `PROJECT_VERSION` is currently `0.1.0`, and
-  `HYPERFRAME_COMPANY_NAME` defaults to `HyperFrame` unless overridden at configure
-  time.
-- Include `LICENSE` and `THIRD_PARTY_NOTICES.md` with binary packages.
-- Run a DAW smoke test: scan VST3, play MIDI, change presets, import an SF2 Draw
-  bank, import an LSDJ Wave bank, export/import `.hyperframe`, save the project,
-  and reopen it.
+## Contact
+
+- GitHub: [Ketose333](https://github.com/Ketose333)
+- Questions and bug reports: [GitHub Issues](https://github.com/Ketose333/HyperFrame/issues)
+
+<p align="right">(<a href="#readme-top">Back to top</a>)</p>
