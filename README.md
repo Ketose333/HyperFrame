@@ -10,6 +10,13 @@ A JUCE VST3 chiptune synth built around a drawable stepped wavetable oscillator 
 ![VST3](https://img.shields.io/badge/VST3-9B59B6?style=flat-square)
 ![License](https://img.shields.io/badge/License-AGPL--3.0--only-blue?style=flat-square)
 
+<!-- PORTFOLIO:FACTS:START -->
+- 기간: 2026.07.01 ~ 현재 (진행 중) (active)
+- 현재 스택: C++, JUCE, VST3, CMake
+- 현재 설명: 드로잉 웨이브테이블 신스 VST3 플러그인
+- 저장소: https://github.com/Ketose333/HyperFrame
+<!-- PORTFOLIO:FACTS:END -->
+
 ## Download
 
 Get the latest VST3 from the [Releases page](https://github.com/Ketose333/HyperFrame/releases).
@@ -218,9 +225,3 @@ notices are listed in `THIRD_PARTY_NOTICES.md`.
 
 <p align="right">(<a href="#readme-top">Back to top</a>)</p>
 
-<!-- PORTFOLIO:FACTS:START -->
-- 기간: 2026.07.01 ~ 현재 (진행 중) (active)
-- 현재 스택: C++, JUCE, VST3, CMake
-- 현재 설명: 드로잉 웨이브테이블 신스 VST3 플러그인
-- 저장소: https://github.com/Ketose333/HyperFrame
-<!-- PORTFOLIO:FACTS:END -->
